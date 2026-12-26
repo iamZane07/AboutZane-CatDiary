@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>猫咪日记 · 网站编辑器</title>
+  <link rel="icon" href="/site/favicon.jpg">
+  <link rel="stylesheet" href="/editor.css">
+</head>
+<body>
+  <header class="ed-topbar">
+    <div class="ed-brand">
+      <img src="/site/favicon.jpg" alt="" width="34" height="34">
+      <div>
+        <strong>猫咪日记 · 网站编辑器</strong>
+        <span id="dirty-badge" class="ed-badge">已是最新</span>
+      </div>
+    </div>
+    <div class="ed-actions">
+      <button type="button" class="ed-btn ed-btn-ghost" id="btn-preview">预览网站 ↗</button>
+      <button type="button" class="ed-btn ed-btn-ghost" id="btn-backup">下载备份</button>
+      <button type="button" class="ed-btn ed-btn-ghost" id="btn-import">导入备份</button>
+      <input type="file" id="file-import" accept="application/json,.json" hidden>
+      <button type="button" class="ed-btn ed-btn-outline" id="btn-export-zip">导出部署包 (.zip)</button>
+      <button type="button" class="ed-btn ed-btn-primary" id="btn-save">保存并更新网页</button>
+    </div>
+  </header>
+
+  <div class="ed-layout">
+    <aside class="ed-sidebar">
+      <nav class="ed-nav" aria-label="编辑栏目">
+        <button type="button" class="active" data-panel="home"><span>🏠</span>首页文字与照片</button>
+        <button type="button" data-panel="socials"><span>💌</span>社交按钮与赞赏</button>
+        <button type="button" data-panel="links"><span>🎫</span>导航票据卡片</button>
+        <button type="button" data-panel="manual"><span>📖</span>个人说明书</button>
+        <button type="button" data-panel="settings"><span>⚙️</span>页脚、网站与 SEO</button>
+      </nav>
+      <div class="ed-tip-box">
+        <strong>不用碰 HTML</strong>
+        <p>点右上角「保存并更新网页」后，成品会自动写入 <b>dist/</b> 文件夹（纯网页文件，上传只看它）。</p>
+        <p>每次保存会自动备份旧内容到 backups/；预览标签页保存后自动刷新。</p>
+        <a href="/site/manual.html" target="catDiaryPreview">单独预览说明书 ↗</a>
+      </div>
+    </aside>
+    <main class="ed-main" id="panel-root">
+      <div class="ed-loading">正在读取网站内容…</div>
+    </main>
+  </div>
+
+  <div class="ed-toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/editor.js"></script>
+</body>
+</html>

@@ -1,0 +1,507 @@
+{
+  "version": 1,
+  "site": {
+    "url": "https://example.com",
+    "brand": "沈嘉辰的猫咪日记",
+    "diaryNo": "DIARY NO. 001",
+    "homeTitle": "沈嘉辰 (Zane) 的个人主页｜猫咪手帐与日常",
+    "homeDescription": "沈嘉辰（Zane）的个人主页示例：分享生活灵感、阅读笔记、猫咪日常，以及一份轻松好读的个人说明书。",
+    "manualSeoTitle": "沈嘉辰的个人说明书｜性格、爱好与相处指南",
+    "manualSeoDescription": "个人说明书示例页：关于我的性格特点、兴趣爱好、社交方式和生活想法，帮助你快速了解我。",
+    "hero": {
+      "dateLabel": "2026 · 12月 · 晴",
+      "title": "把平凡的日子，\n过成喜欢的样子。",
+      "bio": "你好，我是沈嘉辰（Zane）。喜欢用照片和文字收藏生活里的小确幸：一杯热咖啡、一本读到一半的书，还有窗边晒太阳的小猫。欢迎来这里坐坐。",
+      "labels": [
+        "手帐记录中",
+        "咖啡与阅读",
+        "猫咪观察员"
+      ],
+      "mainPhoto": "favicon.jpg",
+      "mainPhotoAlt": "沈嘉辰的猫咪贴纸头像",
+      "mainCaption": "今日份的松弛感",
+      "showSubPhoto": true,
+      "subPhoto": "pic/cat-1.png",
+      "subCaption": "午后晒太阳的小猫",
+      "showDoodle": true,
+      "doodleCat": "random"
+    },
+    "socials": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com",
+        "tip": false,
+        "enLabel": "GitHub"
+      },
+      {
+        "label": "Email",
+        "href": "mailto:hello@example.com",
+        "tip": false,
+        "enLabel": "Email"
+      },
+      {
+        "label": "赞赏",
+        "href": "thankyou.jpg",
+        "tip": true,
+        "enLabel": "Tip"
+      }
+    ],
+    "linksHeader": "今日导航",
+    "linksSub": "挑一张感兴趣的票根去看看",
+    "links": [
+      {
+        "title": "手帐博客",
+        "desc": "记录灵感与生活随笔",
+        "href": "https://example.com/blog",
+        "badge": "更新",
+        "disabled": false,
+        "highlight": false,
+        "enTitle": "Journal Blog",
+        "enDesc": "Notes and daily stories",
+        "separate": false
+      },
+      {
+        "title": "灵感收藏",
+        "desc": "一些喜欢的片段与点子",
+        "href": "https://example.com/notes",
+        "badge": "",
+        "disabled": false,
+        "highlight": false,
+        "enTitle": "Little Ideas",
+        "enDesc": "Favorite sparks and notes",
+        "separate": false
+      },
+      {
+        "title": "新栏目企划",
+        "desc": "慢慢准备，敬请期待",
+        "href": "",
+        "badge": "筹备中",
+        "disabled": true,
+        "highlight": false,
+        "enTitle": "Coming Soon",
+        "enDesc": "Something new is brewing",
+        "separate": false
+      },
+      {
+        "title": "个人说明书",
+        "desc": "花三分钟，认识屏幕这边的我",
+        "href": "manual.html",
+        "badge": "推荐",
+        "disabled": false,
+        "highlight": true,
+        "enTitle": "Personal Manual",
+        "enDesc": "Get to know me in three minutes",
+        "separate": true
+      }
+    ],
+    "footerText": "用心收藏每一个普通又闪亮的日子",
+    "en": {
+      "enabled": true,
+      "navHome": "Home",
+      "navManual": "Manual",
+      "heroDate": "Dec · 2026 · Sunny",
+      "heroTitle": "Turn ordinary days\ninto favorite moments.",
+      "heroBio": "Hi, I’m Zane (沈嘉辰). This cozy corner collects little everyday sparks: a warm cup of coffee, a half-read book, and cats napping in the afternoon sun.",
+      "heroLabels": [
+        "Journal Keeper",
+        "Coffee & Books",
+        "Cat Observer"
+      ],
+      "mainCaption": "Today’s cozy mood",
+      "subCaption": "Afternoon nap in the sun",
+      "linksHeader": "Today’s Picks",
+      "linksSub": "Pick a ticket to explore",
+      "tipLabel": "Tip",
+      "footerText": "Collecting small, shining moments",
+      "linkEn": [
+        {
+          "title": "Journal Blog",
+          "desc": "Notes and daily stories"
+        },
+        {
+          "title": "Little Ideas",
+          "desc": "Favorite sparks and notes"
+        },
+        {
+          "title": "Coming Soon",
+          "desc": "Something new is brewing"
+        },
+        {
+          "title": "Personal Manual",
+          "desc": "Get to know me in three minutes"
+        }
+      ],
+      "copyrightText": "沈嘉辰",
+      "skipLink": "Skip to content"
+    },
+    "tipImage": "thankyou.jpg",
+    "brandIcon": "cat/1.svg",
+    "copyrightText": "沈嘉辰",
+    "icpText": "",
+    "icpUrl": "",
+    "footerLinks": [
+      {
+        "text": "个人说明书",
+        "href": "manual.html",
+        "enText": "Manual"
+      },
+      {
+        "text": "联系我",
+        "href": "mailto:hello@example.com",
+        "enText": "Contact"
+      }
+    ],
+    "ui": {
+      "tabHome": "首页",
+      "tabManual": "说明书",
+      "skipLink": "跳到正文"
+    },
+    "ownerName": "沈嘉辰",
+    "ownerAltNames": [
+      "Zane"
+    ],
+    "favicon": "favicon.ico",
+    "ogImage": "",
+    "keywords": "沈嘉辰, 个人主页, 猫咪日记, 个人说明书",
+    "themeLightColor": "#efe9de",
+    "themeDarkColor": "#211b19",
+    "customCss": "",
+    "tipTitle": "心意收到啦！",
+    "tipText": "这里是赞赏弹窗的示例文案，感谢你的喜欢与支持～",
+    "defaultTheme": "auto"
+  },
+  "manual": {
+    "tag": "Personal Manual",
+    "title": "沈嘉辰的个人说明书",
+    "subtitle": "一份轻松好读的自我介绍：关于性格、爱好、相处方式，还有一些生活里的碎碎念。",
+    "updated": "2026年12月27日",
+    "sections": [
+      {
+        "title": "前言",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "很高兴在这里遇见你。希望这本小小的说明书，能帮你快速认识屏幕另一边的我。"
+          },
+          {
+            "type": "p",
+            "text": "一直觉得，人和人之间的熟悉，往往是从一些很小的话题开始的——比如今天喝到的咖啡、路上偶遇的小猫，或者最近循环的一首歌。"
+          },
+          {
+            "type": "p",
+            "text": "所以我把自己的性格特点、兴趣爱好和相处习惯写在这里。它不是一份严肃的简历，更像是一页随手翻开的手帐。"
+          },
+          {
+            "type": "p",
+            "text": "如果你刚刚认识我，可以从「性格」和「兴趣爱好」读起；如果你已经是老朋友，也欢迎看看那些关于生活的小想法。"
+          },
+          {
+            "type": "p",
+            "text": "当然，文字只能呈现一部分的我。更多有趣的部分，还是要在日常的聊天和相处里慢慢发现。"
+          }
+        ]
+      },
+      {
+        "title": "关于我",
+        "blocks": [
+          {
+            "type": "kv",
+            "items": [
+              [
+                "称呼",
+                "沈嘉辰（Zane）"
+              ],
+              [
+                "身份",
+                "热爱生活与手帐的普通记录者"
+              ],
+              [
+                "性格",
+                "安静慢热，熟悉之后话会变多"
+              ],
+              [
+                "MBTI",
+                "INFP（示例标签）"
+              ],
+              [
+                "标签",
+                "阅读、猫咪、咖啡、散步、随手拍"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "这是一个关于我的基础档案示例。平时喜欢安静有序的生活，也喜欢在周末留一点时间给自己，慢慢散步或者整理房间。"
+          },
+          {
+            "type": "p",
+            "text": "我相信生活里那些看似不起眼的瞬间，往往是后来最值得回味的部分。这个网站就是用来安放它们的。"
+          }
+        ]
+      },
+      {
+        "title": "性格 ｜ 我是一个怎样的人？",
+        "blocks": [
+          {
+            "type": "h3",
+            "text": "我习惯怎样和世界相处"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "做事喜欢先想清楚再行动，比起凑热闹更享受独处时的专注。",
+              "情绪细腻，很容易察觉别人语气的变化，也愿意认真倾听。",
+              "遇到压力时喜欢去散步或者收拾桌面，让自己慢慢安静下来。"
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "朋友眼中的我"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "刚开始聊天会有点客气，熟了之后会分享很多奇思妙想。",
+              "答应别人的事情会记在心里，尽量按时完成。",
+              "不太喜欢争辩输赢，更看重彼此能不能坦诚地说清楚。",
+              "笑点有时候很低，容易被一些无厘头的小事逗笑。"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "兴趣爱好 ｜ 我喜欢什么？",
+        "blocks": [
+          {
+            "type": "card",
+            "emoji": "☀️",
+            "title": "随手拍与光影",
+            "text": "喜欢用手机或相机留住路过的光影：午后的树影、傍晚的云，还有路边偶遇的小动物。\n\n拍照对我来说不是为了追求多专业，而是给以后留一枚可以按图索骥的时间书签。",
+            "photos": []
+          },
+          {
+            "type": "card",
+            "emoji": "🐈",
+            "title": "家里的猫",
+            "text": "猫咪大概是世界上最会享受生活的生物了：晒太阳、打盹、伸懒腰，每一样都做得无比认真。\n\n看着它们慢悠悠的样子，自己紧绷的神经好像也会跟着松下来。",
+            "photos": [
+              {
+                "src": "./pic/cat-1.png",
+                "title": "窗边的下午",
+                "desc": "示例图注：阳光刚好落在桌角，小猫已经打起了瞌睡。"
+              },
+              {
+                "src": "./pic/cat-2.png",
+                "title": "今日份可爱",
+                "desc": "示例图注：一张用来展示相册排版效果的示例照片。"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "emoji": "📚",
+            "title": "阅读与摘抄",
+            "text": "偏爱散文、随笔和一些轻松的小说。读到喜欢的句子，会顺手抄进本子里，或者在页边写下当时的想法。\n\n读书不一定马上有用，但它总能在某个时刻悄悄帮到你。",
+            "photos": []
+          },
+          {
+            "type": "card",
+            "emoji": "☕",
+            "title": "咖啡与点心",
+            "text": "早起一杯热美式，或者周末午后的一杯拿铁，是一天里小小的启动仪式。\n\n偶尔也会研究新的手冲参数，虽然大部分时间还是凭感觉冲，但香气总是让人安心。",
+            "photos": []
+          },
+          {
+            "type": "card",
+            "emoji": "🌿",
+            "title": "散步与发呆",
+            "text": "没什么目的地走一走，看看街边的树和店铺招牌，是很多烦恼最好的解药。",
+            "photos": []
+          }
+        ]
+      },
+      {
+        "title": "社交指南 ｜ 如何与我相处？",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "舒服的相处，是不需要勉强自己找话题，也不必担心冷场。"
+          },
+          {
+            "type": "h3",
+            "text": "怎样快速和我熟起来？"
+          },
+          {
+            "type": "p",
+            "text": "不用刻意寒暄，直接跟我分享你今天遇到的有趣小事，就是最好的开场白。哪怕是一张好看的云，或者一顿好吃的饭。"
+          },
+          {
+            "type": "p",
+            "text": "我很喜欢一起散步聊天，边走边说话会让人放松很多。如果暂时不想说话，安静地待一会儿也完全没关系。"
+          },
+          {
+            "type": "p",
+            "text": "如果你愿意给我推荐一本书、一部电影或者一家小店，我一定会认真记下来，找时间去体验。"
+          },
+          {
+            "type": "h3",
+            "text": "一些让相处更愉快的小默契"
+          },
+          {
+            "type": "p",
+            "text": "回复消息的速度偶尔会慢一点，但每条消息我都会认真看。忙完手头的事情，我会好好回复你。"
+          },
+          {
+            "type": "p",
+            "text": "好朋友之间不需要每天打卡式联系，想起对方的时候发一句消息，就已经很开心了。"
+          },
+          {
+            "type": "p",
+            "text": "真诚的直球永远最打动我：有话直说、有约早说，彼此都不用猜来猜去。"
+          },
+          {
+            "type": "p",
+            "text": "如果哪天我突然想一个人待着，并不代表我心情不好，只是需要一点时间给自己充充电。"
+          }
+        ]
+      },
+      {
+        "title": "关于生活 ｜ 一些不太成熟的想法",
+        "blocks": [
+          {
+            "type": "h3",
+            "text": "把节奏放慢一点"
+          },
+          {
+            "type": "p",
+            "text": "以前总觉得生活要走得很快才不算浪费，后来慢慢发现，按自己的节奏走，反而更容易看清方向。"
+          },
+          {
+            "type": "p",
+            "text": "很多美好的东西都没办法急：一本好书要一页页读，一段关系要一点点磨合，一只小猫的信任也要慢慢赢得。"
+          },
+          {
+            "type": "p",
+            "text": "所以比起宏大的目标，我更喜欢每天给自己留几件能做的小事：晒十分钟太阳、读十页书、好好吃一顿饭。"
+          },
+          {
+            "type": "p",
+            "text": "记录下来不是为了证明什么，只是想让当下的自己记得：这一刻的风、光线和心情，都是真实存在过的。"
+          },
+          {
+            "type": "p",
+            "text": "当然，也会有拖延、懒散和不想动的日子。允许自己有状态不好的时刻，也是生活的一部分。"
+          },
+          {
+            "type": "p",
+            "text": "重要的是第二天醒来，依然愿意把窗帘拉开，继续把没写完的手帐接着写下去。"
+          },
+          {
+            "type": "h3",
+            "text": "关于热爱与坚持"
+          },
+          {
+            "type": "p",
+            "text": "希望看到这里的人，也能在自己的小日子里找到让你安心的节奏。"
+          },
+          {
+            "type": "p",
+            "text": "不必和别人比较谁过得更精彩，适合自己的步调，就是最好的步调。"
+          },
+          {
+            "type": "h3",
+            "text": "那些普通的小日子"
+          },
+          {
+            "type": "p",
+            "text": "把喜欢的角落一点点布置好，把想试的事情一件件试过去，生活就会慢慢有了温度。"
+          },
+          {
+            "type": "p",
+            "text": "这就是目前的一些小想法，也许明年再回头看，又会有新的体会。"
+          },
+          {
+            "type": "p",
+            "text": "生活还很长，我们边走边写。"
+          },
+          {
+            "type": "p",
+            "text": "生活还很长，我们边走边写。"
+          }
+        ]
+      },
+      {
+        "title": "更新日志",
+        "blocks": [
+          {
+            "type": "h3",
+            "text": "v1.0.0 — 2026.12.27"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "整理并上线了个人主页与「个人说明书」，统一为温暖的猫咪手帐风格。",
+              "补充了性格、兴趣和社交指南三个板块，方便新朋友快速了解我。",
+              "适配了深色与浅色两种显示模式，晚上翻阅也更舒服。",
+              "精简了手机端的排版与目录交互，在小屏幕上也能顺畅阅读。"
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "更早的记录"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "开始学习用静态页面搭建个人小站，一点点摸索版式与配色。",
+              "存下了第一批猫咪涂鸦素材，决定用猫咪作为手帐的视觉符号。",
+              "收集了十几张日常照片，准备慢慢放进这个小角落。",
+              "把之前散落在各处的碎碎念整理成文档，作为说明书的初稿。",
+              "给自己的小站取了一个温柔的名字：猫咪日记。"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "联系我",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "如果你想和我打个招呼、交流想法，或者只是分享一首最近喜欢的歌，都很欢迎通过这些方式找到我："
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[给我发邮件](mailto:hello@example.com)：适合认真交流、提问或打个招呼",
+              "[逛逛我的代码仓库](https://github.com)：看看折腾过的小项目",
+              "[去示例博客坐坐](https://example.com/blog)：阅读更多日常随笔"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "发邮件是我最喜欢的联系方式。无论是认真交流一个问题，还是随手写几句日常问候，我都会在空闲时认真阅读并回复。"
+          },
+          {
+            "type": "p",
+            "text": "如果你也在做自己的小网站或折腾有趣的小项目，欢迎随时来交流经验——我很乐意听听你的想法。"
+          },
+          {
+            "type": "p",
+            "text": "希望我们不只在屏幕里擦肩而过，也能在彼此的日常里留下一点温暖的回声。"
+          },
+          {
+            "type": "sign",
+            "text": "—— 沈嘉辰（Zane）"
+          }
+        ]
+      }
+    ],
+    "tocTitle": "本页目录",
+    "updatedPrefix": "最后更新："
+  }
+}
