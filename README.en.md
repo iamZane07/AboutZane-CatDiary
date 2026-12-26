@@ -71,7 +71,7 @@ Released in October 2026, an Apple-inspired minimalist personal manual template 
 | Cat assets | 20 cat SVGs shown as-is | No built-in cat system | All 20 SVGs kept; **visual picker or default random mode**, automatic **cream sticker backing** on dark mode so black cats never vanish |
 | Light / Dark | Primarily manual toggle | System + manual memory | **Auto-follow system + manual memory + double-click to reset to auto**, anti-flash inline head script, dark-tuned colors & contrast |
 | Bilingual switch | Yes | No | Yes (`site.en` fields, persisted preference, UI labels & social labels synced) |
-| TOC & scrolling | None | TOC highlight + inner scroll | **Independent TOC and body scrolling (no scroll chaining)**, smooth easing to card tops, mobile collapses TOC before measuring, Back/Forward support |
+| TOC & scrolling | None | TOC highlight + inner scroll | **Sticky TOC with smart auto-follow** (active item always visible, scrolls back up too) + wheel isolation on TOC + manual-browsing hold |
 | Editing workflow | Edit `content.js` by hand | Write `content.md` syntax | **Built-in visual web editor** (forms, live preview, image upload, cat grid), or edit `content.json` directly |
 | Cross-platform & packaging | Upload static files manually | macOS `.command` + `serve.mjs` only | Unified `网站管理.command` (macOS) & `网站管理.bat` (Windows), one-click zip/folder export, link check, backups & rollback |
 
@@ -95,7 +95,7 @@ Released in October 2026, an Apple-inspired minimalist personal manual template 
 
 ### 3. Manual Reading Experience
 
-- **Decoupled scrolling**: mouse wheel over the sidebar scrolls only the sidebar (no scroll-chaining into the article), and scrolling the article never yanks the sidebar's scroll position.
+- **Smart auto-follow + wheel isolation**: while reading the article, the sidebar stays pinned (`position: sticky` fixed from a broken `overflow-x: hidden` on `body`), and glides smoothly so the active heading stays inside a comfortable visible zone—scrolling back up brings it back up too. When your cursor is over the TOC, wheel events scroll only the TOC, and auto-follow pauses for ~1.6s so manual browsing is never hijacked.
 - **Smooth landing math**: custom `easeInOutCubic` rAF animation (duration scales with distance, capped at ~620ms), interruptible by wheel/touch/keys. Card anchors sit on `<article class="cat-card">` with `scroll-margin-top` so the pink top border is fully visible.
 - **Scroll-spy lock**: `spyLock` prevents intermediate headings from flickering in the TOC while gliding.
 - **Mobile fix**: tapping a mobile TOC link collapses the `<details>` drawer **before** measuring the target offset—eliminating the several-hundred-pixel landing shift caused by layout collapse.
@@ -257,6 +257,11 @@ It must stay saved as **GBK** with `chcp 936` and **CRLF** line endings. Avoid r
 
 **Q4: What is `backups/`? Can I delete it?**
 It's timestamped snapshots created automatically by the editor on each save (plus an exported `manual.md`). Deleting it won't affect the site; it regenerates on the next save. It's gitignored and excluded from deploy packages.
+
+## Changelog
+
+- **v2.0.1 (2026-12-27)**: Fixed sidebar `position: sticky` breaking due to `overflow-x: hidden` on `body` (the whole TOC flew off-screen on long pages); added smart smooth TOC auto-follow in both scroll directions, default top-section highlight, wheel isolation, and manual-browsing hold.
+- **v2.0.0 (2026-12-26)**: Initial merged "Cat Diary" B3 journal theme combining `AboutZane` and `pink-aurora`, with static pre-rendering and the visual editor.
 
 ## Author & License
 

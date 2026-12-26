@@ -172,7 +172,7 @@
 
   /* 说明书目录跳转与滚动监听：
      - 距离自适应缓动滑动（最长约 0.62s，不长距离磨滚也不生硬瞬移），滚轮/触摸可随时接管
-     - 滑动期间锁定高亮到目标项，目录框内部自动跟随当前项
+     - 滑动期间锁定高亮到目标项；目录框自动平滑跟随当前章节，保持在舒适可视区内
      - 移动端先收起目录再测量落点，支持浏览器前进后退 */
   var tocLinks = Array.prototype.slice.call(document.querySelectorAll('[data-toc-link]'));
   var jumpLinks = Array.prototype.slice.call(document.querySelectorAll('.cat-toc a[href^="#"], .cat-mobile-toc a[href^="#"], a[data-scroll-top]'));
@@ -180,6 +180,9 @@
   var reducedMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   var spyLock = false;
   var animId = 0;
+  var tocAnimId = 0;
+  var tocHoldUntil = 0;
+  var lastActiveHref = null;
   var userInteracted = false;
   var ticking = false;
   var ids = [];
@@ -259,6 +262,71 @@
       var subActive = g.querySelector('.toc-subs a.active');
       if (parent) parent.classList.toggle('is-parent-active', !!(subActive && !parent.classList.contains('active')));
     });
+    if (href !== lastActiveHref) {
+      lastActiveHref = href;
+      followTocActive(false);
+    }
+  }
+
+  /* 目录自动跟随正文阅读位置：只在当前高亮项快滑出舒适区时才平滑调整目录框，平时不抖动 */
+  function cancelTocAnim() {
+    if (tocAnimId) {
+      cancelAnimationFrame(tocAnimId);
+      tocAnimId = 0;
+    }
+  }
+  function animateTocTo(top, instant) {
+    cancelTocAnim();
+    var maxT = Math.max(0, tocBox.scrollHeight - tocBox.clientHeight);
+    top = Math.max(0, Math.min(maxT, top));
+    var from = tocBox.scrollTop;
+    var dist = top - from;
+    if (reducedMotion || instant || Math.abs(dist) < 3) {
+      tocBox.scrollTop = top;
+      return;
+    }
+    var duration = Math.min(360, Math.max(160, 140 + Math.abs(dist) * 0.3));
+    var start = null;
+    function step(ts) {
+      if (!tocAnimId) return;
+      if (start === null) start = ts;
+      var p = Math.min(1, (ts - start) / duration);
+      var ease = 1 - Math.pow(1 - p, 3);
+      tocBox.scrollTop = from + dist * ease;
+      if (p < 1) {
+        tocAnimId = requestAnimationFrame(step);
+      } else {
+        tocAnimId = 0;
+        tocBox.scrollTop = top;
+      }
+    }
+    tocAnimId = requestAnimationFrame(step);
+  }
+  function followTocActive(instant) {
+    if (!tocBox || window.innerWidth <= 920) return;
+    if (!instant && Date.now() < tocHoldUntil) return;
+    var active = tocBox.querySelector('[data-toc-link].active');
+    if (!active) return;
+    var maxT = Math.max(0, tocBox.scrollHeight - tocBox.clientHeight);
+    if (maxT <= 1) return;
+    var boxRect = tocBox.getBoundingClientRect();
+    var aRect = active.getBoundingClientRect();
+    var viewTop = tocBox.scrollTop;
+    var viewH = tocBox.clientHeight;
+    var relTop = aRect.top - boxRect.top + viewTop;
+    var relBottom = relTop + aRect.height;
+    var margin = Math.min(92, Math.max(44, viewH * 0.17));
+    var target = viewTop;
+    if (relTop < viewTop + margin) {
+      target = relTop - margin;
+    } else if (relBottom > viewTop + viewH - margin) {
+      target = relBottom - viewH + margin;
+    } else {
+      return;
+    }
+    target = Math.max(0, Math.min(maxT, target));
+    if (Math.abs(target - viewTop) < 2) return;
+    animateTocTo(target, instant);
   }
 
   function updateActive() {
@@ -282,6 +350,8 @@
         }
       }
     }
+    /* 页面顶部还没滑到第一章时，默认高亮第一个章节，保证目录始终有跟随锚点 */
+    if (!current && ids.length) current = ids[0];
     applyActiveHash(current ? '#' + current : '');
   }
 
@@ -300,8 +370,10 @@
         try { history.pushState(null, '', hrefHash || (location.pathname + location.search)); } catch (err) {}
       }
     }
+    tocHoldUntil = 0;
     spyLock = true;
     applyActiveHash(hrefHash);
+    followTocActive(!!opts.instant);
     animateTo(top, !!opts.instant, function () {
       spyLock = false;
       updateActive();
@@ -312,17 +384,26 @@
     }
   }
 
-  /* 桌面左侧目录独立滚动：鼠标在目录上滚只动目录，滚到头也不串去滚正文；正文滚动也不反向拉目录 */
+  /* 桌面左侧目录：滚轮在目录上只滚目录不穿透正文；手动翻目录后短暂挂起自动跟随 1.6s，平时随正文智能跟随 */
   if (tocBox) {
+    var holdTocAuto = function () {
+      tocHoldUntil = Date.now() + 1600;
+      cancelTocAnim();
+    };
     tocBox.addEventListener('wheel', function (e) {
       if (window.innerWidth <= 920) return;
       var d = e.deltaY;
       if (e.deltaMode === 1) d *= 16;
       else if (e.deltaMode === 2) d *= window.innerHeight;
       e.preventDefault();
+      holdTocAuto();
       var maxT = Math.max(0, tocBox.scrollHeight - tocBox.clientHeight);
       tocBox.scrollTop = Math.min(maxT, Math.max(0, tocBox.scrollTop + d));
     }, { passive: false });
+    tocBox.addEventListener('pointerdown', function (e) {
+      if (e.target && e.target.closest && e.target.closest('a')) return;
+      holdTocAuto();
+    }, { passive: true });
   }
 
   jumpLinks.forEach(function (a) {
@@ -357,6 +438,7 @@
     }
     window.addEventListener('scroll', requestSpy, { passive: true });
     window.addEventListener('resize', requestSpy, { passive: true });
+    window.addEventListener('resize', function () { followTocActive(true); }, { passive: true });
 
     var onUserTakeOver = function () {
       userInteracted = true;
@@ -410,6 +492,7 @@
       if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { settleInitialHash(); });
     });
     updateActive();
+    followTocActive(true);
   }
 
   var yearEls = document.querySelectorAll('[data-year]');
