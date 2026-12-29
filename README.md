@@ -9,7 +9,7 @@
 
 我把这两个原本独立的站点合成了一个网站（个人主页 + 独立「个人说明书」页），统一了内容数据源，彻底重做了视觉主题，并针对两个旧版共同存在的 **SEO 抓不到正文、只能手改代码/Markdown、深色猫咪显示异常、跨平台构建与部署麻烦** 等问题做了系统性优化。
 
-仓库里的页面文案全部是自然通顺的示例文字（保留了作者名 **沈嘉辰 / Zane**），个人域名、邮箱、赞赏码均已替换为占位示例，可放心 Fork 后直接改成自己的内容。
+仓库里的页面文案全部是自然通顺的示例文字（保留了作者名 **小辰 / Zane**），个人域名、邮箱、赞赏码均已替换为占位示例，可放心 Fork 后直接改成自己的内容。
 
 ## 目录
 
@@ -212,7 +212,7 @@ node tools/package.mjs --mode both --dest /path/to/output   # 指定导出目录
 ```json
 {
   "site": {
-    "brand": "沈嘉辰的猫咪日记",
+    "brand": "小辰的猫咪日记",
     "defaultTheme": "auto",
     "hero": {
       "title": "把平凡的日子，\n过成喜欢的样子。",
@@ -223,7 +223,7 @@ node tools/package.mjs --mode both --dest /path/to/output   # 指定导出目录
     "en": { "enabled": true, "navHome": "Home", "navManual": "Manual" }
   },
   "manual": {
-    "title": "沈嘉辰的个人说明书",
+    "title": "小辰的个人说明书",
     "tocTitle": "本页目录",
     "sections": [
       {
@@ -264,11 +264,12 @@ node tools/package.mjs --mode both --dest /path/to/output   # 指定导出目录
 
 ## 更新记录
 
+- **v2.0.2（2026-12-29）**：修复了一些BUG
 - **v2.0.1（2026-12-27）**：修复 `body` 的 `overflow-x: hidden` 导致侧边目录 `position: sticky` 失效、长文阅读时目录飞出屏幕的问题；恢复并优化目录随正文智能平滑跟随（往下滚、往回滚均自动定位到舒适可视区，顶部默认高亮第一章），同时保留目录滚轮隔离与手动翻目录短暂挂起。
 - **v2.0.0（2026-12-26）**：由 `AboutZane` 与 `pink-aurora` 合并为「猫咪日记」B3 手帐风模板，静态预渲染与可视化编辑器上线。
 
 ## 作者与许可
 
-- 作者：**沈嘉辰（Zane）**
+- 作者：**小辰（Zane）**
 - 原项目：[AboutZane](https://github.com/iamZane07/AboutZane)（个人说明书）与 [pink-aurora](https://github.com/iamZane07/pink-aurora)（个人主页）
 - 本项目代码基于 [MIT License](LICENSE) 开源。

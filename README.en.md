@@ -9,7 +9,7 @@ This project is a **merger and ground-up optimization** of two of my earlier ope
 
 Both original sites have been combined into a single cohesive website (a homepage plus a standalone Personal Manual page), sharing one unified data source. The visual theme was rebuilt from scratch as a warm paper-journal aesthetic, and I systematically addressed the pain points both predecessors shared: **SEO crawlers seeing empty pages without JS, manual code/Markdown editing, broken cat SVGs in dark mode, and clunky cross-platform packaging.**
 
-All copy in this repository is natural, ready-to-edit sample text (keeping the author's name **沈嘉辰 / Zane**). Domains, emails, and tip images are placeholders, so you can safely fork and personalize it.
+All copy in this repository is natural, ready-to-edit sample text (keeping the author's name **小辰 / Zane**). Domains, emails, and tip images are placeholders, so you can safely fork and personalize it.
 
 ## Table of Contents
 
@@ -208,7 +208,7 @@ Minimal example structure:
 ```json
 {
   "site": {
-    "brand": "沈嘉辰的猫咪日记",
+    "brand": "小辰的猫咪日记",
     "defaultTheme": "auto",
     "hero": {
       "title": "把平凡的日子，\n过成喜欢的样子。",
@@ -219,7 +219,7 @@ Minimal example structure:
     "en": { "enabled": true, "navHome": "Home", "navManual": "Manual" }
   },
   "manual": {
-    "title": "沈嘉辰的个人说明书",
+    "title": "小辰的个人说明书",
     "tocTitle": "本页目录",
     "sections": [
       {
@@ -260,11 +260,12 @@ It's timestamped snapshots created automatically by the editor on each save (plu
 
 ## Changelog
 
+- **v2.0.2 (2026-12-29)**: Fixed some bugs.
 - **v2.0.1 (2026-12-27)**: Fixed sidebar `position: sticky` breaking due to `overflow-x: hidden` on `body` (the whole TOC flew off-screen on long pages); added smart smooth TOC auto-follow in both scroll directions, default top-section highlight, wheel isolation, and manual-browsing hold.
 - **v2.0.0 (2026-12-26)**: Initial merged "Cat Diary" B3 journal theme combining `AboutZane` and `pink-aurora`, with static pre-rendering and the visual editor.
 
 ## Author & License
 
-- Author: **沈嘉辰（Zane）**
+- Author: **小辰（Zane）**
 - Source projects: [AboutZane](https://github.com/iamZane07/AboutZane) (personal manual) and [pink-aurora](https://github.com/iamZane07/pink-aurora) (homepage)
 - Released under the [MIT License](LICENSE).

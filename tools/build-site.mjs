@@ -168,7 +168,7 @@ function renderTocLinks(sections, mobile) {
 
 function headCommon({ title, description, canonical, ogType, ogImage, jsonLd, site }) {
   site = site || {};
-  const author = site.ownerName || '沈嘉辰';
+  const author = site.ownerName || '小辰';
   const favicon = cleanSrc(site.favicon || 'favicon.ico');
   const appleIcon = cleanSrc(site.appleIcon || 'favicon.jpg');
   const keywordsMeta = site.keywords ? `\n  <meta name="keywords" content="${esc(site.keywords)}">` : '';
@@ -261,7 +261,7 @@ function pageShell({ bodyClass, activePage, site, mainHtml, headHtml, extraScrip
         <a href="manual.html"${edgeManual} data-i18n="tabManual">${esc(ui.tabManual || '说明书')}</a>
       </nav>
       <header class="cat-head">
-        <a class="cat-brand" href="index.html"><img class="cat-brand-icon" src="${brand.src}" alt="" width="28" height="28" data-cat-svg="1"${brand.random ? ' data-random-cat="1"' : ''}><span>${esc(site.brand || '沈嘉辰的猫咪日记')}</span></a>
+        <a class="cat-brand" href="index.html"><img class="cat-brand-icon" src="${brand.src}" alt="" width="28" height="28" data-cat-svg="1"${brand.random ? ' data-random-cat="1"' : ''}><span>${esc(site.brand || '小辰的猫咪日记')}</span></a>
         <div class="cat-head-right">
           <span class="cat-diary-no">${esc(site.diaryNo || 'DIARY NO. 2026')}</span>
           ${bodyClass === 'page-home' && site.en && site.en.enabled ? `<button type="button" class="cat-ctrl" id="lang-toggle" aria-label="Switch to English">${esc(site.en.buttonText || 'EN')}</button>` : ''}
@@ -293,7 +293,7 @@ function renderHomePage(site) {
   const sameAsLinks = socials.map(s => s.href).filter(h => /^https?:\/\//i.test(h || ''));
   const personLd = {
     '@type': 'Person',
-    name: site.ownerName || '沈嘉辰',
+    name: site.ownerName || '小辰',
     url: baseUrl + '/',
     image: imgAbs(hero.mainPhoto || 'favicon.jpg'),
     description: site.homeDescription
@@ -418,7 +418,7 @@ function renderManualPage(site, manual) {
         '@type': 'WebPage', name: manual.title || site.manualSeoTitle, url: baseUrl + '/manual.html',
         description: site.manualSeoDescription, inLanguage: 'zh-CN',
         isPartOf: { '@type': 'WebSite', name: site.homeTitle, url: baseUrl + '/' },
-        author: { '@type': 'Person', name: site.ownerName || '沈嘉辰', url: baseUrl + '/' }
+        author: { '@type': 'Person', name: site.ownerName || '小辰', url: baseUrl + '/' }
       },
       {
         '@type': 'BreadcrumbList',

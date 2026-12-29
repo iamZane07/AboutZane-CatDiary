@@ -143,7 +143,7 @@
         '<div class="ed-grid-2">' + field({ label: '日期小票（如 2026 · 猫咪日记）', path: 'site.hero.dateLabel', value: h.dateLabel }) + field({ label: '网站品牌名（左上角）', path: 'site.brand', value: state.site.brand }) + '</div>' +
         field({ label: '首页主标题', path: 'site.hero.title', value: h.title, type: 'textarea', rows: 2, hint: '按回车换行，建议分两行，效果如「今天也在认真 / 生活与吸猫。」' }) +
         field({ label: '自我介绍正文', path: 'site.hero.bio', value: h.bio, type: 'textarea', rows: 4 }) +
-        linesField('粉色小标签', 'site.hero.labels', h.labels, '一行一个标签，建议 2～4 个，例如：INFP、面门教徒、沈嘉辰本人') +
+        linesField('粉色小标签', 'site.hero.labels', h.labels, '一行一个标签，建议 2～4 个，例如：INFP、面门教徒、小辰本人') +
       '</div>' +
 
       '<details class="ed-card"><summary>左上角品牌小图标（点这里展开选猫或改成随机）</summary><div class="ed-details-body">' +
@@ -273,7 +273,7 @@
     if (type === 'kv') return { type: 'kv', items: [['项目', '内容']] };
     if (type === 'card') return { type: 'card', emoji: '', title: '新的图文卡片', text: '在这里写卡片正文。', photos: [] };
     if (type === 'gallery') return { type: 'gallery', photos: [] };
-    return { type: 'sign', text: '—— 沈嘉辰' };
+    return { type: 'sign', text: '—— 小辰' };
   }
 
   function photosEditor(basePath, photos, bIdx) {
@@ -420,12 +420,12 @@
       '<div class="ed-card"><h2>域名与作者身份</h2>' +
         field({ label: '网站正式域名', path: 'site.url', value: s.url, placeholder: 'https://example.com', hint: '结尾不要加斜杠，部署到哪个域名就填哪个' }) +
         '<div class="ed-grid-2">' + field({ label: '左上角品牌名', path: 'site.brand', value: s.brand }) + field({ label: '右上角日记编号', path: 'site.diaryNo', value: s.diaryNo }) + '</div>' +
-        field({ label: '作者姓名（SEO 作者与搜索引擎结构化数据用）', path: 'site.ownerName', value: s.ownerName, placeholder: '沈嘉辰' }) +
+        field({ label: '作者姓名（SEO 作者与搜索引擎结构化数据用）', path: 'site.ownerName', value: s.ownerName, placeholder: '小辰' }) +
       '</div>' +
 
       '<div class="ed-card"><h2>页脚 Copyright、备案号与小字</h2>' +
-        field({ label: '版权文字（Copyright）', path: 'site.copyrightText', value: s.copyrightText, placeholder: '沈嘉辰的猫咪日记', hint: '留空则不显示版权部分；支持 {year} 自动替换当前年份（写了 {year} 就不会自动加 © 和年份前缀）。' }) +
-        field({ label: '版权旁的一句话小字', path: 'site.footerText', value: s.footerText, placeholder: '由沈嘉辰和两只猫共同运营' }) +
+        field({ label: '版权文字（Copyright）', path: 'site.copyrightText', value: s.copyrightText, placeholder: '小辰的猫咪日记', hint: '留空则不显示版权部分；支持 {year} 自动替换当前年份（写了 {year} 就不会自动加 © 和年份前缀）。' }) +
+        field({ label: '版权旁的一句话小字', path: 'site.footerText', value: s.footerText, placeholder: '由小辰和两只猫共同运营' }) +
         '<div class="ed-grid-2">' +
           field({ label: 'ICP 备案号（可选，留空不显示）', path: 'site.icpText', value: s.icpText, placeholder: '如 赣ICP备2026xxxxxx号-1' }) +
           field({ label: '备案号点击跳转链接', path: 'site.icpUrl', value: s.icpUrl, placeholder: 'https://beian.miit.gov.cn/' }) +

@@ -2,23 +2,23 @@
   "version": 1,
   "site": {
     "url": "https://example.com",
-    "brand": "沈嘉辰的猫咪日记",
+    "brand": "小辰的猫咪日记",
     "diaryNo": "DIARY NO. 001",
-    "homeTitle": "沈嘉辰 (Zane) 的个人主页｜猫咪手帐与日常",
-    "homeDescription": "沈嘉辰（Zane）的个人主页示例：分享生活灵感、阅读笔记、猫咪日常，以及一份轻松好读的个人说明书。",
-    "manualSeoTitle": "沈嘉辰的个人说明书｜性格、爱好与相处指南",
+    "homeTitle": "小辰 (Zane) 的个人主页｜猫咪手帐与日常",
+    "homeDescription": "小辰（Zane）的个人主页示例：分享生活灵感、阅读笔记、猫咪日常，以及一份轻松好读的个人说明书。",
+    "manualSeoTitle": "小辰的个人说明书｜性格、爱好与相处指南",
     "manualSeoDescription": "个人说明书示例页：关于我的性格特点、兴趣爱好、社交方式和生活想法，帮助你快速了解我。",
     "hero": {
       "dateLabel": "2026 · 12月 · 晴",
       "title": "把平凡的日子，\n过成喜欢的样子。",
-      "bio": "你好，我是沈嘉辰（Zane）。喜欢用照片和文字收藏生活里的小确幸：一杯热咖啡、一本读到一半的书，还有窗边晒太阳的小猫。欢迎来这里坐坐。",
+      "bio": "你好，我是小辰（Zane）。喜欢用照片和文字收藏生活里的小确幸：一杯热咖啡、一本读到一半的书，还有窗边晒太阳的小猫。欢迎来这里坐坐。",
       "labels": [
         "手帐记录中",
         "咖啡与阅读",
         "猫咪观察员"
       ],
       "mainPhoto": "favicon.jpg",
-      "mainPhotoAlt": "沈嘉辰的猫咪贴纸头像",
+      "mainPhotoAlt": "小辰的猫咪贴纸头像",
       "mainCaption": "今日份的松弛感",
       "showSubPhoto": true,
       "subPhoto": "pic/cat-1.png",
@@ -101,7 +101,7 @@
       "navManual": "Manual",
       "heroDate": "Dec · 2026 · Sunny",
       "heroTitle": "Turn ordinary days\ninto favorite moments.",
-      "heroBio": "Hi, I’m Zane (沈嘉辰). This cozy corner collects little everyday sparks: a warm cup of coffee, a half-read book, and cats napping in the afternoon sun.",
+      "heroBio": "Hi, I’m Zane (小辰). This cozy corner collects little everyday sparks: a warm cup of coffee, a half-read book, and cats napping in the afternoon sun.",
       "heroLabels": [
         "Journal Keeper",
         "Coffee & Books",
@@ -131,12 +131,12 @@
           "desc": "Get to know me in three minutes"
         }
       ],
-      "copyrightText": "沈嘉辰",
+      "copyrightText": "小辰",
       "skipLink": "Skip to content"
     },
     "tipImage": "thankyou.jpg",
     "brandIcon": "cat/1.svg",
-    "copyrightText": "沈嘉辰",
+    "copyrightText": "小辰",
     "icpText": "",
     "icpUrl": "",
     "footerLinks": [
@@ -156,13 +156,13 @@
       "tabManual": "说明书",
       "skipLink": "跳到正文"
     },
-    "ownerName": "沈嘉辰",
+    "ownerName": "小辰",
     "ownerAltNames": [
       "Zane"
     ],
     "favicon": "favicon.ico",
     "ogImage": "",
-    "keywords": "沈嘉辰, 个人主页, 猫咪日记, 个人说明书",
+    "keywords": "小辰, 个人主页, 猫咪日记, 个人说明书",
     "themeLightColor": "#efe9de",
     "themeDarkColor": "#211b19",
     "customCss": "",
@@ -172,7 +172,7 @@
   },
   "manual": {
     "tag": "Personal Manual",
-    "title": "沈嘉辰的个人说明书",
+    "title": "小辰的个人说明书",
     "subtitle": "一份轻松好读的自我介绍：关于性格、爱好、相处方式，还有一些生活里的碎碎念。",
     "updated": "2026年12月27日",
     "sections": [
@@ -209,7 +209,7 @@
             "items": [
               [
                 "称呼",
-                "沈嘉辰（Zane）"
+                "小辰（Zane）"
               ],
               [
                 "身份",
@@ -508,7 +508,7 @@
           },
           {
             "type": "sign",
-            "text": "—— 沈嘉辰（Zane）"
+            "text": "—— 小辰（Zane）"
           }
         ]
       }
